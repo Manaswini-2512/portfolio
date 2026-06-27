@@ -1,0 +1,817 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>TraceBack | Manaswini</title>
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+.project-hero{
+background:linear-gradient(
+135deg,
+rgba(0,255,200,.05),
+rgba(0,170,255,.05)
+);
+border:1px solid var(--card-border);
+border-radius:16px;
+padding:40px;
+margin-bottom:56px;
+position:relative;
+overflow:hidden;
+}
+
+.hero-emoji{
+position:absolute;
+right:35px;
+top:20px;
+font-size:5rem;
+opacity:.08;
+pointer-events:none;
+}
+
+.project-meta{
+display:flex;
+flex-wrap:wrap;
+gap:28px;
+margin-top:22px;
+}
+
+.meta-item{
+display:flex;
+flex-direction:column;
+gap:4px;
+}
+
+.meta-label{
+font-family:'Space Mono',monospace;
+font-size:.65rem;
+letter-spacing:.15em;
+text-transform:uppercase;
+color:var(--neon);
+}
+
+.meta-value{
+font-size:.9rem;
+font-weight:600;
+color:var(--text);
+}
+
+.content-block{
+margin-bottom:48px;
+}
+
+.content-block h2{
+font-size:.75rem !important;
+letter-spacing:.18em;
+text-transform:uppercase;
+font-family:'Space Mono',monospace;
+color:var(--neon);
+margin-bottom:20px !important;
+}
+
+.content-block p{
+color:var(--muted);
+line-height:1.85;
+font-size:.97rem;
+margin-bottom:14px;
+}
+
+.content-block strong{
+color:white;
+}
+
+.two-col{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:24px;
+}
+
+.highlight-box{
+background:rgba(0,255,200,.04);
+border:1px solid rgba(0,255,200,.15);
+border-radius:12px;
+padding:24px;
+}
+
+.highlight-box h3{
+font-size:.92rem;
+color:white;
+margin-bottom:14px;
+}
+
+.highlight-box ul{
+list-style:none;
+}
+
+.highlight-box li{
+padding:8px 0 8px 18px;
+position:relative;
+color:var(--muted);
+line-height:1.6;
+}
+
+.highlight-box li::before{
+content:"▹";
+position:absolute;
+left:0;
+color:var(--neon);
+}
+
+@media(max-width:700px){
+
+.two-col{
+grid-template-columns:1fr;
+}
+
+.project-hero{
+padding:28px;
+}
+
+.hero-emoji{
+display:none;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<a href="index.html" class="nav-logo">
+M<span>.</span>
+</a>
+
+<div class="nav-links" id="navLinks">
+
+<a href="index.html#about">About</a>
+
+<a href="index.html#skills">Skills</a>
+
+<a href="index.html#projects">Projects</a>
+
+<a href="index.html#contact">Contact</a>
+
+</div>
+
+<div class="hamburger"
+onclick="document.getElementById('navLinks').classList.toggle('open')">
+
+<span></span>
+<span></span>
+<span></span>
+
+</div>
+
+</nav>
+
+<div class="project-page">
+
+<div class="project-hero">
+
+<span class="hero-emoji">🚀</span>
+
+<p class="section-label" style="margin-bottom:10px;">
+
+// AI Powered Coding Mentor
+
+</p>
+
+<h1 style="margin-bottom:18px;">
+
+🚀 TraceBack
+
+</h1>
+
+<p style="max-width:620px;color:var(--muted);line-height:1.8;margin:0;">
+
+TraceBack is an AI-powered coding mentor that helps learners understand
+why programming mistakes occur instead of simply identifying whether a
+solution is correct. By combining Google Gemini, concept mapping, and
+interactive visualizers, the platform transforms coding mistakes into
+structured learning opportunities.
+
+</p>
+<div class="hero-actions" style="margin-top:28px;">
+
+<a href="https://trace-back-omega.vercel.app/"
+class="btn btn-primary"
+target="_blank">
+
+🚀 Live Demo
+
+</a>
+
+<a href="https://github.com/Manaswini-2512/TraceBack"
+class="btn btn-primary"
+target="_blank">
+
+💻 GitHub
+
+</a>
+
+</div>
+
+<div class="project-meta">
+
+<div class="meta-item">
+<span class="meta-label">Project</span>
+<span class="meta-value">AI Learning Platform</span>
+</div>
+
+<div class="meta-item">
+<span class="meta-label">Role</span>
+<span class="meta-value">Solo Developer</span>
+</div>
+
+<div class="meta-item">
+<span class="meta-label">Stack</span>
+<span class="meta-value">React • Node.js • Gemini API</span>
+</div>
+
+<div class="meta-item">
+<span class="meta-label">Deployment</span>
+<span class="meta-value">Vercel</span>
+</div>
+
+</div>
+
+</div>
+
+<!-- ============================== -->
+
+<div class="content-block">
+
+<h2>
+
+Overview
+
+</h2>
+
+<p>
+
+Traditional coding platforms usually report whether a solution is correct
+or incorrect but rarely explain the reasoning behind mistakes.
+TraceBack bridges this gap by analyzing submitted code using AI,
+identifying weak concepts, recommending prerequisite topics,
+and providing personalized improvement suggestions.
+
+</p>
+
+<p>
+
+To make learning more intuitive, the platform also includes interactive
+BFS and DFS visualizers together with a Concept Dependency Graph,
+helping students strengthen their problem-solving skills and prepare
+for technical interviews.
+
+</p>
+
+</div>
+
+<!-- ============================== -->
+
+<div class="content-block">
+
+<h2>
+
+My Role & Contribution
+
+</h2>
+
+<div class="two-col">
+
+<div class="highlight-box">
+
+<h3>🤖 AI Development</h3>
+
+<ul>
+
+<li>Integrated Google Gemini API for intelligent code analysis.</li>
+
+<li>Designed structured prompts for consistent JSON responses.</li>
+
+<li>Implemented root cause detection and concept recommendation logic.</li>
+
+<li>Generated interview readiness and optimization insights.</li>
+
+</ul>
+
+</div>
+
+<div class="highlight-box">
+
+<h3>💻 Frontend Development</h3>
+
+<ul>
+
+<li>Built the interface using React and Tailwind CSS.</li>
+
+<li>Developed BFS and DFS interactive visualizers.</li>
+
+<li>Designed the Concept Dependency Graph interface.</li>
+
+<li>Created responsive dashboards for AI-generated feedback.</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</div>
+<!-- ============================== -->
+
+<div class="content-block">
+
+<h2>
+
+AI Analysis Engine
+
+</h2>
+
+<div class="two-col">
+
+<div class="highlight-box">
+
+<h3>🤖 Intelligent Code Analysis</h3>
+
+<ul>
+
+<li>Analyzes submitted code using Google Gemini API.</li>
+
+<li>Understands logic beyond syntax and compiler errors.</li>
+
+<li>Identifies root causes behind incorrect solutions.</li>
+
+<li>Provides structured AI-generated learning feedback.</li>
+
+</ul>
+
+</div>
+
+<div class="highlight-box">
+
+<h3>📊 Performance Insights</h3>
+
+<ul>
+
+<li>Optimization Score (0–100)</li>
+
+<li>Confidence Score (0–100)</li>
+
+<li>Interview Readiness Score (0–100)</li>
+
+<li>Time & Space Complexity Evaluation</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ============================== -->
+
+<div class="content-block">
+
+<h2>
+
+Key Features
+
+</h2>
+
+<div class="two-col">
+
+<div class="highlight-box">
+
+<h3>🧠 Learning Intelligence</h3>
+
+<ul>
+
+<li>Root Cause Detection</li>
+
+<li>Concept Gap Identification</li>
+
+<li>Prerequisite Topic Recommendations</li>
+
+<li>Personalized Learning Roadmap</li>
+
+<li>Optimization Suggestions</li>
+
+</ul>
+
+</div>
+
+<div class="highlight-box">
+
+<h3>🎯 Personalized Guidance</h3>
+
+<ul>
+
+<li>Interview-focused practice questions.</li>
+
+<li>Weak topic recommendations.</li>
+
+<li>Edge case detection.</li>
+
+<li>Recurring mistake identification.</li>
+
+<li>Regression alerts for repeated errors.</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ============================== -->
+
+<div class="content-block">
+
+<h2>
+
+Interactive Visualizers
+
+</h2>
+
+<div class="two-col">
+
+<div class="highlight-box">
+
+<h3>🌳 BFS Visualizer</h3>
+
+<ul>
+
+<li>Step-by-step Breadth First Search traversal.</li>
+
+<li>Animated queue operations.</li>
+
+<li>Execution replay functionality.</li>
+
+<li>Interactive learning experience.</li>
+
+</ul>
+
+</div>
+
+<div class="highlight-box">
+
+<h3>🌲 DFS Visualizer</h3>
+
+<ul>
+
+<li>Recursive Depth First Search simulation.</li>
+
+<li>Animated traversal process.</li>
+
+<li>Stack visualization.</li>
+
+<li>Replay and progress tracking.</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ============================== -->
+
+<div class="content-block">
+
+<h2>
+
+Challenges & Solutions
+
+</h2>
+
+<div class="two-col">
+
+<div class="highlight-box">
+
+<h3>🤖 Prompt Engineering</h3>
+
+<ul>
+
+<li>Designed prompts that consistently returned structured JSON.</li>
+
+<li>Reduced AI hallucinations using predefined output schemas.</li>
+
+<li>Simplified frontend rendering by enforcing predictable responses.</li>
+
+</ul>
+
+</div>
+
+<div class="highlight-box">
+
+<h3>⚙️ Dynamic User Experience</h3>
+
+<ul>
+
+<li>Built reusable visualization components.</li>
+
+<li>Connected AI responses directly to interactive UI.</li>
+
+<li>Maintained responsiveness across desktop and mobile devices.</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ============================== -->
+
+<div class="content-block">
+
+<h2>
+
+What I Learned
+
+</h2>
+
+<div class="learned-grid">
+
+<div class="learned-card">
+
+<span class="icon">🤖</span>
+
+<h4>Prompt Engineering</h4>
+
+<p>
+
+Designed structured prompts that generated reliable AI responses for frontend integration.
+
+</p>
+
+</div>
+
+<div class="learned-card">
+
+<span class="icon">⚛️</span>
+
+<h4>React Development</h4>
+
+<p>
+
+Built reusable components and organized the application with a scalable architecture.
+
+</p>
+
+</div>
+
+<div class="learned-card">
+
+<span class="icon">🔗</span>
+
+<h4>API Integration</h4>
+
+<p>
+
+Integrated Google Gemini API with REST-based communication for real-time analysis.
+
+</p>
+
+</div>
+
+<div class="learned-card">
+
+<span class="icon">📊</span>
+
+<h4>Visualization Design</h4>
+
+<p>
+
+Created interactive algorithm visualizers focused on improving conceptual understanding.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+<!-- ============================== -->
+
+<div class="content-block">
+
+<h2>
+
+Tech Stack
+
+</h2>
+
+<div class="tech-stack">
+
+<span class="tech-pill">React.js</span>
+
+<span class="tech-pill">Node.js</span>
+
+<span class="tech-pill">Express.js</span>
+
+<span class="tech-pill">Tailwind CSS</span>
+
+<span class="tech-pill">JavaScript</span>
+
+<span class="tech-pill">Google Gemini API</span>
+
+<span class="tech-pill">REST API</span>
+
+<span class="tech-pill">Vercel</span>
+
+<span class="tech-pill">Git</span>
+
+<span class="tech-pill">GitHub</span>
+
+</div>
+
+</div>
+
+<!-- ============================== -->
+
+<div class="content-block">
+
+<h2>
+
+Screenshots
+
+</h2>
+
+<div class="screenshots">
+
+<div>
+
+<img
+src="images/landing.png"
+alt="Landing Page"
+width="320">
+
+<p style="margin-top:10px;color:var(--muted);font-size:.85rem;text-align:center;">
+
+Landing Page
+
+</p>
+
+</div>
+
+<div>
+
+<img
+src="images/analysis.png"
+alt="AI Analysis"
+width="320">
+
+<p style="margin-top:10px;color:var(--muted);font-size:.85rem;text-align:center;">
+
+AI Analysis Dashboard
+
+</p>
+
+</div>
+
+<div>
+
+<img
+src="images/bfs.png"
+alt="BFS Visualizer"
+width="320">
+
+<p style="margin-top:10px;color:var(--muted);font-size:.85rem;text-align:center;">
+
+BFS Visualizer
+
+</p>
+
+</div>
+
+<div>
+
+<img
+src="images/dependency.png"
+alt="Concept Dependency Graph"
+width="320">
+
+<p style="margin-top:10px;color:var(--muted);font-size:.85rem;text-align:center;">
+
+Concept Dependency Graph
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ============================== -->
+
+<div class="content-block">
+
+<h2>
+
+Project Highlights
+
+</h2>
+
+<div class="two-col">
+
+<div class="highlight-box">
+
+<h3>🚀 Highlights</h3>
+
+<ul>
+
+<li>AI-powered code analysis using Google Gemini.</li>
+
+<li>Root cause detection instead of simple error reporting.</li>
+
+<li>Interactive BFS and DFS visualizers.</li>
+
+<li>Concept Dependency Graph for structured learning.</li>
+
+<li>Responsive React interface deployed on Vercel.</li>
+
+</ul>
+
+</div>
+
+<div class="highlight-box">
+
+<h3>📈 Outcomes</h3>
+
+<ul>
+
+<li>Strengthened React component architecture.</li>
+
+<li>Improved prompt engineering skills.</li>
+
+<li>Integrated REST APIs with AI services.</li>
+
+<li>Built reusable visualization components.</li>
+
+<li>Designed an end-to-end AI learning platform.</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ============================== -->
+
+<div class="project-links">
+
+
+
+<a
+href="index.html#projects"
+class="btn btn-outline">
+
+⬅ Back to Portfolio
+
+</a>
+
+</div>
+
+</div>
+
+<footer>
+
+<p>
+
+© 2026 Manaswini Thatipally
+
+</p>
+
+<p style="margin-top:10px;">
+
+HTML • CSS • JavaScript
+
+</p>
+
+</footer>
+
+</body>
+
+</html>

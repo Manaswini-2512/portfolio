@@ -15,6 +15,7 @@
     <a href="index.html#skills">Skills</a>
     <a href="index.html#projects">Projects</a>
     <a href="index.html#contact">Contact</a>
+     <a href="resume.pdf" target="_blank">Resume</a>
   </div>
   <div class="hamburger" onclick="document.getElementById('navLinks').classList.toggle('open')">
     <span></span><span></span><span></span>
@@ -27,20 +28,41 @@
 
   <div class="projects-grid reveal-stagger">
     <div class="card">
-      <span class="card-emoji">🎮</span>
-      <h3>Stacking Plates</h3>
-      <p>Multi-level Pygame puzzle game with timer-based gameplay, leaderboard tracking, and undo functionality.</p>
-      <div class="card-tags">
-        <span class="tag">Python</span>
-        <span class="tag">Pygame</span>
-      </div>
-      <a href="stacking.html" class="btn btn-outline">View Details →</a>
-    </div>
 
-    <div class="card">
+  <span class="card-emoji">🚀</span>
+
+  <h3>TraceBack</h3>
+
+  <p>
+    AI-powered learning platform that analyzes coding solutions,
+    identifies concept gaps, recommends learning paths, and visualizes
+    algorithms using Google Gemini.
+  </p>
+
+  <div class="card-tags">
+
+    <span class="tag">React</span>
+
+    <span class="tag">Node.js</span>
+
+    <span class="tag">Gemini API</span>
+
+    <span class="tag">Vercel</span>
+
+  </div>
+
+  <a href="traceback.html" class="btn btn-outline">
+
+    View Details →
+
+  </a>
+
+
+</div>
+<div class="card">
       <span class="card-emoji">🌍</span>
       <h3>Trawell</h3>
-      <p>Full-stack MERN tourism platform for exploring destinations and purchasing handicrafts online.</p>
+      <p>AI-powered travel platform that generates personalized itineraries and connects travelers with local artisans through a cultural marketplace.</p>
       <div class="card-tags">
         <span class="tag">MongoDB</span>
         <span class="tag">React</span>
@@ -49,6 +71,18 @@
       <a href="trawell.html" class="btn btn-outline">View Details →</a>
     </div>
 
+    <div class="card">
+      <span class="card-emoji">💰</span>
+      <h3>SIP Advisor</h3>
+      <p>AI-assisted investment planning platform that recommends personalized SIP strategies based on financial goals, savings, and risk profile.</p>
+      <div class="card-tags">
+        <span class="tag">Python</span>
+        <span class="tag">Flask</span>
+        <span class="tag">JS</span>
+      </div>
+      <a href="sip.html" class="btn btn-outline">View Details →</a>
+    </div>
+    
     <div class="card">
       <span class="card-emoji">🏠</span>
       <h3>Hostel Allocation</h3>
@@ -62,23 +96,39 @@
     </div>
 
     <div class="card">
-      <span class="card-emoji">💰</span>
-      <h3>SIP Advisor</h3>
-      <p>Financial advisory web app for analyzing Systematic Investment Plans with data visualization.</p>
+      <span class="card-emoji">🎮</span>
+      <h3>Stacking Plates</h3>
+      <p>Multi-level Pygame puzzle game with timer-based gameplay, leaderboard tracking, and undo functionality.</p>
       <div class="card-tags">
         <span class="tag">Python</span>
-        <span class="tag">Flask</span>
-        <span class="tag">JS</span>
+        <span class="tag">Pygame</span>
       </div>
-      <a href="sip.html" class="btn btn-outline">View Details →</a>
+      <a href="stacking.html" class="btn btn-outline">View Details →</a>
     </div>
+
+    
+    
+
+   
   </div>
 </section>
 
-<footer>
-  <p>Designed &amp; built by <span>Manaswini</span> · 2025</p>
-</footer>
 
+<footer>
+
+<p>
+
+© 2026 Manaswini Thatipally
+
+</p>
+
+<p style="margin-top:10px;">
+
+HTML • CSS • JavaScript
+
+</p>
+
+</footer>
 <script>
   const observer = new IntersectionObserver((entries) => {
     entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
